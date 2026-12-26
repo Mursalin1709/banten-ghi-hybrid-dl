@@ -1,0 +1,13 @@
+Model,Horizon,RMSE (W/m2),MAE (W/m2),R2 Score
+1. Baseline (1x Dense),t+1 jam,37.29,21.06,0.9809
+1. Baseline (1x Dense),t+6 jam,60.95,32.5,0.9489
+1. Baseline (1x Dense),t+24 jam,64.27,36.87,0.9432
+2. Model Usulan (CNN-2xLSTM-Dense),t+1 jam,33.12,16.81,0.9849
+2. Model Usulan (CNN-2xLSTM-Dense),t+6 jam,56.58,26.86,0.9559
+2. Model Usulan (CNN-2xLSTM-Dense),t+24 jam,59.74,28.54,0.9509
+3. Variasi 1 (Kurangi 1 LSTM),t+1 jam,42.63,23.55,0.975
+3. Variasi 1 (Kurangi 1 LSTM),t+6 jam,59.34,31.63,0.9515
+3. Variasi 1 (Kurangi 1 LSTM),t+24 jam,60.36,31.7,0.9499
+4. Variasi 2 (Ganti ke GRU),t+1 jam,33.14,17.79,0.9849
+4. Variasi 2 (Ganti ke GRU),t+6 jam,57.58,28.02,0.9544
+4. Variasi 2 (Ganti ke GRU),t+24 jam,59.76,29.4,0.9509

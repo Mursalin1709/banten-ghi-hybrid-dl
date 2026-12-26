@@ -1,0 +1,5 @@
+Model,Parameter,Waktu (dtk),RMSE Avg,MAE Avg,R2 Avg
+1. Baseline (1x Dense),7043,23.47,55.49,30.14,0.9576
+2. Model Usulan (CNN-2xLSTM-Dense),48387,56.02,51.21,24.07,0.9639
+3. Variasi 1 (Kurangi 1 LSTM),15363,38.46,54.72,28.96,0.9588
+4. Variasi 2 (Ganti ke GRU),37315,48.46,51.59,25.07,0.9634
